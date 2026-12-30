@@ -33,7 +33,7 @@
 
 ### 3. 确认当前任务
 
-按 [下发与接单查重](AGENTS.md) 先核授权、完整编号、同目标成果与接手记录。规则和复制块见 [任务接收](docs/agent/DEVELOPMENT_WORKFLOW.md)。待验只返回原报告，不自动重跑。
+按 [下发与接单查重](AGENTS.md) 先核授权、完整编号、同目标成果与接手记录。规则和两行复制格式见 [任务接收](docs/agent/DEVELOPMENT_WORKFLOW.md)。待验只返回原报告，不自动重跑。
 
 - 完整读取任务书，记录编号、目标、验收标准与禁止事项
 - 编号唯一性检索：`tasks/`、`reports/`、`docs/development_reports/`、`docs/reports/`、`git log`
