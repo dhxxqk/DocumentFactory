@@ -17,7 +17,7 @@ docs/development_reports/TASK_xxx_REPORT.md
 ```markdown
 # TASK Report
 
-Task:
+Task: 〈完整编号〉 〈原任务显示名〉
 
 Date:
 
@@ -38,7 +38,7 @@ Agent:
 
 ### 字段填写要求
 
-- **Task**：任务编号与名称
+- **Task**：完整任务编号与名称，沿用提示词首行的显示名
 - **Date**：实际完成日期（必要时带时区与时间戳）
 - **Agent**：实际执行的 Agent / 模型名称；多 Agent 协作时全部列出并注明分工
 - **Summary**：做了什么、RESULT（PASS / FAIL / CONDITIONAL）及判定依据
